@@ -14,6 +14,17 @@ Portable Piano is a small native macOS instrument. It opens as a floating glass 
 - Window and app-audio recording to MP4
 - Menu bar access
 
+## Download
+
+1. Open the [latest release](https://github.com/Visual-Studio-Coder/portable-piano/releases/latest).
+2. Download `Portable-Piano-1.0.dmg`.
+3. Open the DMG and drag Portable Piano to the Applications folder.
+4. Start Portable Piano from the Applications folder.
+
+The ZIP file contains the same application without the DMG installer.
+
+Version 1.0 has an ad-hoc signature. It does not have Apple Developer ID signing or notarization. macOS can block the first start. If this occurs, Control-click the application, select **Open**, and confirm the action. You can also approve the application in **System Settings > Privacy & Security**.
+
 ## Run it
 
 1. Open `PortablePiano.xcodeproj` in Xcode 26 or later.
